@@ -1,0 +1,375 @@
+// Corporate Color Palette
+$navy-blue: #1f3a4c;
+$minty-teal: #73e9c7;
+$gold: #d4af37;
+$charcoal: #333333;
+$white: #ffffff;
+$light-grey: #f4f4f4;
+$border-grey: #e0e0e0;
+
+// Typography
+body, .q-layout {
+  font-family: 'Roboto', sans-serif;
+  color: $charcoal;
+}
+
+h1, h2, h3, h4, h5, h6, 
+.text-h1, .text-h2, .text-h3, .text-h4, .text-h5, .text-h6,
+.q-toolbar-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+// Layout Structure
+.q-layout {
+  min-height: 100vh;
+}
+
+.q-header {
+  background: $navy-blue !important;
+  color: $white !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 3000 !important;
+  
+  .q-toolbar {
+    padding: 6px 16px;
+    min-height: 56px;
+    
+    .q-toolbar-title {
+      color: $white;
+      font-size: 1.25rem;
+      font-weight: 600;
+      
+      img {
+        filter: brightness(0) invert(1); // Makes logo white if it's dark
+      }
+    }
+    
+    .q-btn {
+      color: $white;
+      
+      &:hover {
+        background-color: rgba(115, 233, 199, 0.1);
+        color: $minty-teal;
+      }
+    }
+  }
+}
+
+.q-footer {
+  background: $charcoal !important;
+  color: $white !important;
+  position: fixed !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 3000 !important;
+  
+  .q-toolbar {
+    padding: 8px 16px;
+    min-height: 48px;
+  }
+}
+
+.progress-footer {
+  background: $charcoal;
+  color: $white;
+  font-size: 11px;
+  padding: 8px 16px;
+  
+  .q-icon {
+    color: $minty-teal;
+  }
+}
+
+// Drawer Styling
+.q-drawer {
+  background: $white !important;
+  border-right: 1px solid $border-grey !important;
+  top: 56px !important; // Position below header
+  height: calc(100vh - 104px) !important; // Account for header and footer
+  
+  .q-list {
+    padding: 8px !important;
+  }
+  
+  .q-item-label--header {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: $navy-blue;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 16px 12px 8px 12px;
+  }
+}
+
+.sidebar-button {
+  margin: 2px 4px !important;
+  border-radius: 8px !important;
+  transition: all 0.2s ease !important;
+  
+  &:hover {
+    background: rgba(115, 233, 199, 0.08) !important;
+    color: $minty-teal !important;
+    
+    .q-icon {
+      color: $minty-teal !important;
+    }
+  }
+  
+  &.q-router-link--active {
+    background: rgba(31, 58, 76, 0.08) !important;
+    color: $navy-blue !important;
+    font-weight: 500 !important;
+    
+    .q-icon {
+      color: $navy-blue !important;
+    }
+  }
+  
+  .q-item__section {
+    padding: 8px 12px;
+  }
+  
+  .q-item__label {
+    font-size: 0.875rem;
+    font-weight: 400;
+  }
+}
+
+// Main Content
+.q-page-container {
+  padding-top: 56px !important; // Account for fixed header
+  padding-bottom: 48px !important; // Account for fixed footer
+  min-height: calc(100vh - 104px) !important;
+}
+
+.main-content {
+  padding: 16px;
+  background: $light-grey;
+  min-height: calc(100vh - 104px);
+}
+
+// Cards and Content
+.q-card {
+  border-radius: 8px !important;
+  box-shadow: 0 1px 6px rgba(31, 58, 76, 0.06) !important;
+  border: 1px solid $border-grey;
+  
+  .q-card-section {
+    padding: 16px !important;
+    
+    .text-h4, .text-h5, .text-h6 {
+      color: $navy-blue;
+    }
+  }
+}
+
+// Compact Layout Global Styles
+.compact-layout,
+.main-content {
+  .q-card {
+    margin-bottom: 12px;
+  }
+  
+  .q-gutter-md > * {
+    margin: 8px !important;
+  }
+  
+  .q-gutter-sm > * {
+    margin: 4px !important;
+  }
+  
+  .q-mb-lg {
+    margin-bottom: 16px !important;
+  }
+  
+  .q-mb-md {
+    margin-bottom: 12px !important;
+  }
+  
+  .q-mb-sm {
+    margin-bottom: 8px !important;
+  }
+  
+  .q-mt-lg {
+    margin-top: 16px !important;
+  }
+  
+  .q-mt-md {
+    margin-top: 12px !important;
+  }
+  
+  .q-pt-md {
+    padding-top: 12px !important;
+  }
+  
+  .q-pa-md {
+    padding: 12px !important;
+  }
+}
+
+// Forms and Inputs
+.q-field {
+  margin-bottom: 8px;
+  
+  .q-field__control {
+    background: $white;
+    border-radius: 6px;
+    min-height: 40px;
+    
+    &:before {
+      border-color: $border-grey;
+    }
+    
+    &:hover:before {
+      border-color: $minty-teal;
+    }
+  }
+  
+  .q-field__marginal {
+    height: 40px;
+  }
+  
+  &.q-field--focused {
+    .q-field__control:before {
+      border-color: $minty-teal;
+    }
+    
+    .q-field__label {
+      color: $minty-teal;
+    }
+  }
+}
+
+// Buttons
+.q-btn {
+  border-radius: 4px !important;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  text-transform: none;
+  min-height: 28px;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  
+  &.q-btn--standard {
+    &.q-btn--primary {
+      background: $minty-teal !important;
+      color: $charcoal !important;
+      
+      &:hover {
+        background: $gold !important;
+        color: $white !important;
+      }
+    }
+    
+    &.q-btn--secondary {
+      background: $navy-blue !important;
+      color: $white !important;
+      
+      &:hover {
+        background: rgba(31, 58, 76, 0.8) !important;
+      }
+    }
+  }
+}
+
+// Tables
+.q-table {
+  background: $white;
+  
+  .q-table__top {
+    background: $light-grey;
+    
+    .text-h6 {
+      color: $navy-blue;
+    }
+  }
+  
+  thead {
+    background: rgba(31, 58, 76, 0.05);
+    
+    th {
+      color: $navy-blue;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+  }
+  
+  tbody tr:nth-child(even) {
+    background: rgba(244, 244, 244, 0.3);
+  }
+}
+
+// Authentication Pages
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, $navy-blue 0%, rgba(31, 58, 76, 0.8) 100%);
+  
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23ffffff" opacity="0.05"/><circle cx="75" cy="75" r="1" fill="%23ffffff" opacity="0.05"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    opacity: 0.3;
+  }
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: $white;
+  border: 1px solid $border-grey;
+  position: relative;
+  z-index: 1;
+  
+  .text-h4 {
+    color: $navy-blue;
+  }
+  
+  .text-subtitle2 {
+    color: rgba(51, 51, 51, 0.7);
+  }
+}
+
+// Chips and Tags
+.q-chip {
+  border-radius: 16px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 0.75rem;
+}
+
+// Links
+a {
+  color: $minty-teal;
+  text-decoration: none;
+  
+  &:hover {
+    color: $gold;
+    text-decoration: underline;
+  }
+}
+
+// Notifications
+.q-notification {
+  border-radius: 8px !important;
+  
+  &.q-notification--positive {
+    background: $minty-teal !important;
+    color: $charcoal !important;
+  }
+}

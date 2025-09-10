@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(quasar create:*)",
+      "Bash(mkdir:*)",
+      "Read(//c/Users/corri/Documents/**)",
+      "Bash(composer:*)",
+      "Bash(php artisan vendor:publish:*)",
+      "Bash(php artisan:*)",
+      "Bash(mysql:*)",
+      "Bash(php:*)",
+      "Bash(npm run dev:*)",
+      "Bash(sed:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
